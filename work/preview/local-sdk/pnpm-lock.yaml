@@ -1,0 +1,25 @@
+lockfileVersion: '9.0'
+
+settings:
+  autoInstallPeers: true
+  excludeLinksFromLockfile: false
+
+importers:
+
+  .:
+    dependencies:
+      coder-coding-dev-sdk:
+        specifier: https://robot.chaoxing.com/coder-sdk/coder-coding-dev-sdk-1.0.4-20261203.cf2f5678c.tgz
+        version: https://robot.chaoxing.com/coder-sdk/coder-coding-dev-sdk-1.0.4-20261203.cf2f5678c.tgz
+
+packages:
+
+  coder-coding-dev-sdk@https://robot.chaoxing.com/coder-sdk/coder-coding-dev-sdk-1.0.4-20261203.cf2f5678c.tgz:
+    resolution: {integrity: sha512-KdFJf+bSsQKB012liH1jaQwc+p2E9mfarTd83g4uh4ybyNR6e/DO3wrthJ3R+vdLlmHHdbCw7+UIVm4aBY1eSw==, tarball: https://robot.chaoxing.com/coder-sdk/coder-coding-dev-sdk-1.0.4-20261203.cf2f5678c.tgz}
+    version: 1.0.4
+    engines: {node: 22.23.4}
+    hasBin: true
+
+snapshots:
+
+  coder-coding-dev-sdk@https://robot.chaoxing.com/coder-sdk/coder-coding-dev-sdk-1.0.4-20261203.cf2f5678c.tgz: {}

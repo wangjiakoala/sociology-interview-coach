@@ -1,0 +1,11 @@
+node_modules/
+.next/
+.accounts/
+.field-photos/
+.classroom/
+.env*
+*.sqlite*
+*.gguf
+*.tsbuildinfo
+.DS_Store
+output/

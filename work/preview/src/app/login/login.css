@@ -1,0 +1,37 @@
+.entry{min-height:100svh;display:grid;grid-template-columns:1.2fr 1fr;align-items:center;gap:7%;max-width:1160px;margin:auto;padding:4%;font-family:var(--font-serif);color:#103f31}
+.welcome{text-align:center}
+.welcome small{color:#a84e24;letter-spacing:.12em}
+.welcome h1{font-size:clamp(36px,4.5vw,64px);font-weight:600;margin:18px 0 10px}
+.welcome p{letter-spacing:.12em;color:#526c60}
+.welcome:after{content:'';display:block;background:url(/campus-fieldwork.webp) center/cover;aspect-ratio:1.38;margin-top:18px;mask-image:radial-gradient(ellipse,#000 48%,transparent 73%)}
+.entry section{padding:clamp(22px,3vw,46px);border:1px solid #dce2d7;border-radius:24px;background:#fffdf9;box-shadow:0 18px 70px #224a2c09}
+.entry h2{font-size:28px;font-weight:600;margin:28px 0 16px}
+.roles{display:flex;background:#f1f3eb;border-radius:30px;padding:4px}
+.entry button{cursor:pointer;min-height:44px;width:100%;border-radius:30px}
+.roles [aria-pressed=true]{background:#fff;color:#065835;box-shadow:0 2px 8px #133e2414;font-weight:bold}
+.entry input{display:block;width:100%;border:1px solid #9eafa6;border-radius:10px;padding:11px 13px;background:white;margin:6px 0 18px;font-size:16px}
+.entry form button{background:#08763e;color:white;margin:8px 0;height:48px}
+.entry section>button{font-size:14px;color:#426658}
+.entry [role=alert]{color:#ad3825}
+@media(max-width:760px){.entry{display:flex;flex-direction:column;justify-content:center;gap:22px;padding:28px 18px}.entry section{width:min(100%,420px)}.welcome:after{display:none}.welcome h1{margin:8px 0}}
+.entry{max-width:1220px;gap:8%;grid-template-columns:1.26fr 1fr}
+body:has(.entry){background:radial-gradient(ellipse at 8% 85%,#f9ecd6a6,transparent 46%),radial-gradient(ellipse at 96% 6%,#e4ecdcaa,transparent 46%),#fcf9f4}
+.welcome small,.entry button{display:flex;align-items:center;justify-content:center;gap:9px}
+.welcome small{color:#37624e;font-size:17px;font-weight:600}
+.welcome h1{position:relative;isolation:isolate;margin:20px 0}
+.welcome h1:after{content:'';position:absolute;background:#f3ca55;width:2.5em;height:.12em;left:50%;bottom:0;transform:translateX(-50%) rotate(-3deg);clip-path:polygon(0 30%,80% 0,100% 60%,0 100%);z-index:-1}
+.welcome:after{aspect-ratio:1.36;margin-top:8px}
+.entry section{width:100%;max-width:450px;padding:clamp(24px,3vw,40px);border-color:#e4e4d8;box-shadow:0 20px 64px #3f462511}
+.entry h2{margin:24px 0 20px;font-weight:bold}
+.entry button svg{width:18px;height:18px}
+.entry input{border-color:#c4cfc5;margin:7px 0 16px;padding:12px 15px}
+.entry input:focus{outline:3px solid #16714b19;border-color:#197a52}
+.entry input::placeholder{color:#818e86;letter-spacing:0;font-size:15px}
+.entry .pin{letter-spacing:.6em;font-size:20px}
+.entry form button{background:#08623f;gap:12px;font-weight:600}
+.entry form button:hover{background:#07482f}
+.entry .trial{border:1px solid #a5bca9;color:#175c3e;font-size:16px;margin:5px 0;height:46px}
+.entry .trial:hover{background:#f0f4eb}
+.entry .signup{margin-bottom:-12px}
+.entry .signup:hover{text-decoration:underline}
+@media(max-width:760px){.entry{gap:22px;padding:24px 18px}.welcome small{font-size:14px}.welcome h1{margin:8px 0 12px}.welcome p{font-size:14px}.entry h2{font-size:24px;margin:18px 0 14px}.entry section{max-width:410px}}
